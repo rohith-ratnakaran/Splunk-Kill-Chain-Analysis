@@ -36,7 +36,6 @@ I uploaded each file through **Settings → Add Data → Upload**.
 ![Upload review: BitLocker log](screenshots/S4.png)
 ![Successful upload](screenshots/S5.png)
 
-**Problem I fixed:** on my first attempt, each file was indexed as a single large event. I changed the event breaking to **Every Line** and uploaded the files again into a new index, which gave 10 separate events.
 
 ## 4. Checking the data
 
